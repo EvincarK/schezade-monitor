@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796197252",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796197252",
-    "fetched_at_utc": "2026-12-02T07:40:52.520871+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796291894",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796291894",
+    "fetched_at_utc": "2026-12-03T09:58:14.770824+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 441639,
-    "text_chars": 10030,
-    "link_count": 392,
-    "sha256": "084a8eb3e8048c2acb81a79b8b40ba8b634610d7ca8c7139519398ecd99722f8",
+    "html_chars": 437021,
+    "text_chars": 9641,
+    "link_count": 388,
+    "sha256": "51cc46773985bef83dc68d33205fe39aafa0991dc2afc2313c00875bd0377bbc",
     "response_headers": {
-      "Date": "Wed, 02 Dec 2026 07:40:54 GMT",
+      "Date": "Thu, 03 Dec 2026 09:58:16 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 30,
+  "count": 28,
   "items": [
     {
       "listing_id": 6168,
@@ -58,19 +58,6 @@
       "discount_percent": 60,
       "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6166"
-    },
-    {
-      "listing_id": 6165,
-      "product_gid": 5715,
-      "brand": "Fosi Audio",
-      "product_name": "SK02",
-      "category": "엠프,DAC",
-      "grade": "리뷰개봉품",
-      "current_price": 74500,
-      "original_price": 149000,
-      "discount_percent": 50,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6165"
     },
     {
       "listing_id": 6164,
@@ -136,6 +123,19 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6155"
+    },
+    {
+      "listing_id": 6153,
+      "product_gid": 5855,
+      "brand": "FIIO",
+      "product_name": "FT1 [Black Walnut]",
+      "category": "헤드폰",
+      "grade": "박스훼손품",
+      "current_price": 161000,
+      "original_price": 230000,
+      "discount_percent": 30,
+      "condition": "상태 95% · 신품과 거의 동일",
+      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6153"
     },
     {
       "listing_id": 6148,
@@ -268,19 +268,6 @@
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4783"
     },
     {
-      "listing_id": 4760,
-      "product_gid": 4771,
-      "brand": "Null Audio",
-      "product_name": "Lune MKVII [IPX - 2.5mm]",
-      "category": "케이블",
-      "grade": "전시품",
-      "current_price": 79000,
-      "original_price": 265000,
-      "discount_percent": 70,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4760"
-    },
-    {
       "listing_id": 4602,
       "product_gid": 4953,
       "brand": "Effect Audio",
@@ -292,19 +279,6 @@
       "discount_percent": 70,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4602"
-    },
-    {
-      "listing_id": 4566,
-      "product_gid": 5087,
-      "brand": "Null Audio",
-      "product_name": "Symphonym Aoraki MKII [2pin - 2.5mm]",
-      "category": "케이블",
-      "grade": "전시품",
-      "current_price": 321000,
-      "original_price": 1070000,
-      "discount_percent": 70,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4566"
     },
     {
       "listing_id": 4527,
