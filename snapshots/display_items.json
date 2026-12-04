@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796291894",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796291894",
-    "fetched_at_utc": "2026-12-03T09:58:14.770824+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796367926",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796367926",
+    "fetched_at_utc": "2026-12-04T07:05:26.720235+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 437021,
-    "text_chars": 9641,
-    "link_count": 388,
-    "sha256": "51cc46773985bef83dc68d33205fe39aafa0991dc2afc2313c00875bd0377bbc",
+    "html_chars": 432549,
+    "text_chars": 9353,
+    "link_count": 384,
+    "sha256": "e7d4c24c1991b94c3ea68bd59eb3572c9ec189903d693f50a674c4b736fc88ef",
     "response_headers": {
-      "Date": "Thu, 03 Dec 2026 09:58:16 GMT",
+      "Date": "Fri, 04 Dec 2026 07:05:28 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 28,
+  "count": 26,
   "items": [
     {
       "listing_id": 6168,
@@ -123,32 +123,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6155"
-    },
-    {
-      "listing_id": 6153,
-      "product_gid": 5855,
-      "brand": "FIIO",
-      "product_name": "FT1 [Black Walnut]",
-      "category": "헤드폰",
-      "grade": "박스훼손품",
-      "current_price": 161000,
-      "original_price": 230000,
-      "discount_percent": 30,
-      "condition": "상태 95% · 신품과 거의 동일",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6153"
-    },
-    {
-      "listing_id": 6148,
-      "product_gid": 5230,
-      "brand": "Westone",
-      "product_name": "MACH 20",
-      "category": "이어폰",
-      "grade": "전시품",
-      "current_price": 159600,
-      "original_price": 399000,
-      "discount_percent": 60,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6148"
     },
     {
       "listing_id": 6146,
