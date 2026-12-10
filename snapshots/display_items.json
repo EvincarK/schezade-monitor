@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796832528",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796832528",
-    "fetched_at_utc": "2026-12-09T16:08:48.356218+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796884645",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1796884645",
+    "fetched_at_utc": "2026-12-10T06:37:25.088963+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 444078,
-    "text_chars": 10276,
-    "link_count": 394,
-    "sha256": "5333ef35d0f226256aab655b219fa5a1082b562c5b8a52272052a9c66712074f",
+    "html_chars": 437226,
+    "text_chars": 9743,
+    "link_count": 388,
+    "sha256": "24369cf6c3abaddf6b7f17596bc0df169f760b5bfbfaebd51ae332dca86321a9",
     "response_headers": {
-      "Date": "Wed, 09 Dec 2026 16:08:49 GMT",
+      "Date": "Thu, 10 Dec 2026 06:37:26 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 31,
+  "count": 28,
   "items": [
     {
       "listing_id": 6176,
@@ -34,19 +34,6 @@
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6176"
     },
     {
-      "listing_id": 6175,
-      "product_gid": 6591,
-      "brand": "EarAcoustic Audio",
-      "product_name": "OSHUN-LTD [플래티넘]",
-      "category": "이어폰",
-      "grade": "리뷰개봉품",
-      "current_price": 131500,
-      "original_price": 263000,
-      "discount_percent": 50,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6175"
-    },
-    {
       "listing_id": 6174,
       "product_gid": 6547,
       "brand": "AZLA",
@@ -58,19 +45,6 @@
       "discount_percent": 40,
       "condition": "상태 90% · 신품과 거의 동일",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6174"
-    },
-    {
-      "listing_id": 6173,
-      "product_gid": 6416,
-      "brand": "AUDEZE",
-      "product_name": "Maxwell 2 [PlayStation 용]",
-      "category": "헤드폰",
-      "grade": "리뷰개봉품",
-      "current_price": 266000,
-      "original_price": 532000,
-      "discount_percent": 50,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6173"
     },
     {
       "listing_id": 6172,
@@ -162,19 +136,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6159"
-    },
-    {
-      "listing_id": 6153,
-      "product_gid": 5855,
-      "brand": "FIIO",
-      "product_name": "FT1 [Black Walnut]",
-      "category": "헤드폰",
-      "grade": "박스훼손품",
-      "current_price": 161000,
-      "original_price": 230000,
-      "discount_percent": 30,
-      "condition": "상태 95% · 신품과 거의 동일",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6153"
     },
     {
       "listing_id": 6146,
