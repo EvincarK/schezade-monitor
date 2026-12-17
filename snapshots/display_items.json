@@ -3,17 +3,17 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797490655",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797490655",
-    "fetched_at_utc": "2026-12-17T06:57:35.699538+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797516452",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797516452",
+    "fetched_at_utc": "2026-12-17T14:07:32.367843+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 427940,
+    "html_chars": 427934,
     "text_chars": 9522,
     "link_count": 388,
-    "sha256": "be4fe118c17ee88929283424b4c590629295b9ac3db9614738b8236a192fc51e",
+    "sha256": "c6fd4ee424cb8d34d8fc764c1db960296703c3e051257a0c5ff44d6f9eba1f87",
     "response_headers": {
-      "Date": "Thu, 17 Dec 2026 06:57:37 GMT",
+      "Date": "Thu, 17 Dec 2026 14:07:33 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
