@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797568726",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797568726",
-    "fetched_at_utc": "2026-12-18T04:38:46.846383+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797591579",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797591579",
+    "fetched_at_utc": "2026-12-18T10:59:39.256289+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 425746,
-    "text_chars": 9401,
-    "link_count": 386,
-    "sha256": "cda56c9ff94c8ae24ad31afba4286f2ce1384baf1b842f23146d4cd50cd940f1",
+    "html_chars": 423538,
+    "text_chars": 9276,
+    "link_count": 384,
+    "sha256": "0e94ed7f80d2a4bf651c00727206835edd4dbde7e35853732b8e7aa22e5fd69d",
     "response_headers": {
-      "Date": "Fri, 18 Dec 2026 04:38:48 GMT",
+      "Date": "Fri, 18 Dec 2026 10:59:40 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 26,
+  "count": 25,
   "items": [
     {
       "listing_id": 6174,
@@ -97,19 +97,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6162"
-    },
-    {
-      "listing_id": 6159,
-      "product_gid": 5636,
-      "brand": "aune",
-      "product_name": "AR5000",
-      "category": "헤드폰",
-      "grade": "전시품",
-      "current_price": 193600,
-      "original_price": 484000,
-      "discount_percent": 60,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6159"
     },
     {
       "listing_id": 6146,
