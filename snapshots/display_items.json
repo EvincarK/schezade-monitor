@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797591579",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797591579",
-    "fetched_at_utc": "2026-12-18T10:59:39.256289+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797612115",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797612115",
+    "fetched_at_utc": "2026-12-18T16:41:55.298303+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 423538,
-    "text_chars": 9276,
-    "link_count": 384,
-    "sha256": "0e94ed7f80d2a4bf651c00727206835edd4dbde7e35853732b8e7aa22e5fd69d",
+    "html_chars": 419008,
+    "text_chars": 8948,
+    "link_count": 380,
+    "sha256": "b3b623abe1b0431e98a8096a49447c7358fc7c4c29423e027a0732b4018d3dde",
     "response_headers": {
-      "Date": "Fri, 18 Dec 2026 10:59:40 GMT",
+      "Date": "Fri, 18 Dec 2026 16:41:56 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 25,
+  "count": 23,
   "items": [
     {
       "listing_id": 6174,
@@ -45,19 +45,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6172"
-    },
-    {
-      "listing_id": 6171,
-      "product_gid": 5714,
-      "brand": "ULTRASONE",
-      "product_name": "Signature Fusion",
-      "category": "헤드폰",
-      "grade": "전시품",
-      "current_price": 195900,
-      "original_price": 653000,
-      "discount_percent": 70,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6171"
     },
     {
       "listing_id": 6168,
@@ -318,19 +305,6 @@
       "discount_percent": 70,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4050"
-    },
-    {
-      "listing_id": 4046,
-      "product_gid": 3338,
-      "brand": "Effect Audio",
-      "product_name": "Horus [2pin - 3.5mm]",
-      "category": "케이블",
-      "grade": "전시품",
-      "current_price": 762000,
-      "original_price": 2540000,
-      "discount_percent": 70,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4046"
     },
     {
       "listing_id": 4039,
