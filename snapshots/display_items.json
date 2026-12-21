@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797808293",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797808293",
-    "fetched_at_utc": "2026-12-20T23:11:33.047150+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797828315",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1797828315",
+    "fetched_at_utc": "2026-12-21T04:45:15.779750+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 419013,
-    "text_chars": 8948,
-    "link_count": 380,
-    "sha256": "61c56fa6b4fec59f0662e3b604cac9ffdcfa8773043c2cb676ab069d38481a24",
+    "html_chars": 417418,
+    "text_chars": 8719,
+    "link_count": 379,
+    "sha256": "f5949ecb84408e144e94ec42817c3dab1553d44c9e5149fdf39c286f1ac6b260",
     "response_headers": {
-      "Date": "Sun, 20 Dec 2026 23:11:34 GMT",
+      "Date": "Mon, 21 Dec 2026 04:45:17 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 23,
+  "count": 22,
   "items": [
     {
       "listing_id": 6174,
@@ -136,19 +136,6 @@
       "discount_percent": 60,
       "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6115"
-    },
-    {
-      "listing_id": 6114,
-      "product_gid": 6257,
-      "brand": "BEARBRICK Audio",
-      "product_name": "400% Chrome Metals Collection [Silver]",
-      "category": "기타 액세서리",
-      "grade": "전시품",
-      "current_price": 279600,
-      "original_price": 699000,
-      "discount_percent": 60,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6114"
     },
     {
       "listing_id": 6113,
