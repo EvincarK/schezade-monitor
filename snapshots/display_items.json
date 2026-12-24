@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798096226",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798096226",
-    "fetched_at_utc": "2026-12-24T07:10:26.414245+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798126279",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798126279",
+    "fetched_at_utc": "2026-12-24T15:31:19.887360+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 420611,
-    "text_chars": 8749,
-    "link_count": 381,
-    "sha256": "44834ef73ed70b0cdfce84dba519bd89cdf3cb910e0dfdec3732e46de0ca393b",
+    "html_chars": 422881,
+    "text_chars": 8922,
+    "link_count": 383,
+    "sha256": "3d6c6d131281164e4e72368af8777b9402edd0d3088f6b2a57b91679e43f3fd7",
     "response_headers": {
-      "Date": "Thu, 24 Dec 2026 07:10:28 GMT",
+      "Date": "Thu, 24 Dec 2026 15:31:21 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 22,
+  "count": 23,
   "items": [
     {
       "listing_id": 6196,
@@ -292,6 +292,19 @@
       "discount_percent": 70,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4050"
+    },
+    {
+      "listing_id": 4046,
+      "product_gid": 3338,
+      "brand": "Effect Audio",
+      "product_name": "Horus [2pin - 3.5mm]",
+      "category": "케이블",
+      "grade": "전시품",
+      "current_price": 762000,
+      "original_price": 2540000,
+      "discount_percent": 70,
+      "condition": "상태 70% · 사용 흔적 있음",
+      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=4046"
     },
     {
       "listing_id": 4039,
