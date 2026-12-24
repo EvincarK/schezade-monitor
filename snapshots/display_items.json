@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798070508",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798070508",
-    "fetched_at_utc": "2026-12-24T00:01:48.959964+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798096226",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798096226",
+    "fetched_at_utc": "2026-12-24T07:10:26.414245+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 421251,
-    "text_chars": 8850,
+    "html_chars": 420611,
+    "text_chars": 8749,
     "link_count": 381,
-    "sha256": "f2674b537ff1b7009835c4db0731f8fba07964130023cd9045a2f0e96e405666",
+    "sha256": "44834ef73ed70b0cdfce84dba519bd89cdf3cb910e0dfdec3732e46de0ca393b",
     "response_headers": {
-      "Date": "Thu, 24 Dec 2026 00:01:50 GMT",
+      "Date": "Thu, 24 Dec 2026 07:10:28 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 23,
+  "count": 22,
   "items": [
     {
       "listing_id": 6196,
@@ -97,19 +97,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6162"
-    },
-    {
-      "listing_id": 6146,
-      "product_gid": 6042,
-      "brand": "FiiO",
-      "product_name": "JF11 [White]",
-      "category": "이어폰",
-      "grade": "전시품",
-      "current_price": 4700,
-      "original_price": 11900,
-      "discount_percent": 61,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6146"
     },
     {
       "listing_id": 6145,
