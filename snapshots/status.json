@@ -1,22 +1,22 @@
 {
-  "fetched_at_utc": "2026-12-23T19:50:18.861791+00:00",
+  "fetched_at_utc": "2026-12-24T00:01:48.959964+00:00",
   "ok": true,
   "targets": {
     "display": {
       "name": "display",
       "ok": true,
       "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-      "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798055418",
-      "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798055418",
-      "fetched_at_utc": "2026-12-23T19:50:18.861791+00:00",
+      "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798070508",
+      "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798070508",
+      "fetched_at_utc": "2026-12-24T00:01:48.959964+00:00",
       "status_code": 200,
       "title": "전시 · 개봉품",
-      "html_chars": 421258,
+      "html_chars": 421251,
       "text_chars": 8850,
       "link_count": 381,
-      "sha256": "7bc970e856842eb4b925dd499f3f5b6b00397f5647a6eb82c5d9e85329b0af17",
+      "sha256": "f2674b537ff1b7009835c4db0731f8fba07964130023cd9045a2f0e96e405666",
       "response_headers": {
-        "Date": "Wed, 23 Dec 2026 19:50:20 GMT",
+        "Date": "Thu, 24 Dec 2026 00:01:50 GMT",
         "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
         "Cache-Control": "no-store, no-cache, must-revalidate"
       },
@@ -26,21 +26,21 @@
       "name": "step_sale",
       "ok": true,
       "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/step-sale/index.php",
-      "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/step-sale/index.php?_schezade_monitor_ts=1798055418",
-      "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/step-sale/index.php?_schezade_monitor_ts=1798055418",
-      "fetched_at_utc": "2026-12-23T19:50:18.861791+00:00",
+      "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/step-sale/index.php?_schezade_monitor_ts=1798070508",
+      "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/step-sale/index.php?_schezade_monitor_ts=1798070508",
+      "fetched_at_utc": "2026-12-24T00:01:48.959964+00:00",
       "status_code": 200,
       "title": "계단식 세일",
-      "html_chars": 913781,
-      "text_chars": 52485,
-      "link_count": 689,
-      "sha256": "e0314c9d8adea21c24ff22dbb0869bac3ca0631e4ec31ea281cec1168e2253b3",
+      "html_chars": 908973,
+      "text_chars": 52028,
+      "link_count": 686,
+      "sha256": "9eb91fd7c8cc7cde90589626d66331a632157ea4abed05b37b652af4b40da760",
       "response_headers": {
-        "Date": "Wed, 23 Dec 2026 19:50:23 GMT",
+        "Date": "Thu, 24 Dec 2026 00:01:53 GMT",
         "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
         "Cache-Control": "no-store, no-cache, must-revalidate"
       },
-      "item_count": 118
+      "item_count": 117
     }
   }
 }
