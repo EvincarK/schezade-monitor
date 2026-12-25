@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798146550",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798146550",
-    "fetched_at_utc": "2026-12-24T21:09:10.699704+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798164939",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798164939",
+    "fetched_at_utc": "2026-12-25T02:15:39.622734+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 422889,
-    "text_chars": 8922,
-    "link_count": 383,
-    "sha256": "48a72bc63caf15b1beb24206b459ab7ac95b4990daf803a1b93dcdf969b5e72f",
+    "html_chars": 420499,
+    "text_chars": 8687,
+    "link_count": 381,
+    "sha256": "69a5d14eddf92e81e0d198f9993e1e7769380105853dc687ee141bf5fddd8842",
     "response_headers": {
-      "Date": "Thu, 24 Dec 2026 21:09:12 GMT",
+      "Date": "Fri, 25 Dec 2026 02:15:41 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 23,
+  "count": 22,
   "items": [
     {
       "listing_id": 6196,
@@ -58,19 +58,6 @@
       "discount_percent": 60,
       "condition": "상태 70% · 사용 흔적 있음",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6172"
-    },
-    {
-      "listing_id": 6168,
-      "product_gid": 6257,
-      "brand": "BEARBRICK Audio",
-      "product_name": "400% Chrome Metals Collection [Silver]",
-      "category": "기타 액세서리",
-      "grade": "전시품",
-      "current_price": 279600,
-      "original_price": 699000,
-      "discount_percent": 60,
-      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6168"
     },
     {
       "listing_id": 6166,
