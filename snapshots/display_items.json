@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798678538",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798678538",
-    "fetched_at_utc": "2026-12-31T00:55:38.769966+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798703189",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798703189",
+    "fetched_at_utc": "2026-12-31T07:46:29.843375+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 420442,
-    "text_chars": 8559,
-    "link_count": 382,
-    "sha256": "060a0fcb0ba73828f981b43cbd7c13664409abab966aba951c8bc097aa4da157",
+    "html_chars": 422673,
+    "text_chars": 8706,
+    "link_count": 384,
+    "sha256": "3b233a34e8cb5fbdca3005e58d0eb98dbc51b8eabac114dfb51670f9838dac26",
     "response_headers": {
-      "Date": "Thu, 31 Dec 2026 00:55:40 GMT",
+      "Date": "Thu, 31 Dec 2026 07:46:31 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 22,
+  "count": 23,
   "items": [
     {
       "listing_id": 6210,
@@ -47,19 +47,6 @@
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6209"
     },
     {
-      "listing_id": 6206,
-      "product_gid": 5734,
-      "brand": "Questyle Audio",
-      "product_name": "M15i [Black]",
-      "category": "엠프,DAC",
-      "grade": "전시품",
-      "current_price": 114400,
-      "original_price": 286000,
-      "discount_percent": 60,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6206"
-    },
-    {
       "listing_id": 6201,
       "product_gid": 6309,
       "brand": "aune",
@@ -86,6 +73,19 @@
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6196"
     },
     {
+      "listing_id": 6178,
+      "product_gid": 6442,
+      "brand": "MEZE",
+      "product_name": "STRADA",
+      "category": "헤드폰",
+      "grade": "리뷰개봉품",
+      "current_price": 615000,
+      "original_price": 1230000,
+      "discount_percent": 50,
+      "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
+      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6178"
+    },
+    {
       "listing_id": 6174,
       "product_gid": 6547,
       "brand": "AZLA",
@@ -97,6 +97,19 @@
       "discount_percent": 40,
       "condition": "상태 90% · 신품과 거의 동일",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6174"
+    },
+    {
+      "listing_id": 6172,
+      "product_gid": 4784,
+      "brand": "VISION EARS",
+      "product_name": "PHONIX [매트블랙]",
+      "category": "이어폰",
+      "grade": "전시품",
+      "current_price": 2880000,
+      "original_price": 7200000,
+      "discount_percent": 60,
+      "condition": "상태 70% · 사용 흔적 있음",
+      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6172"
     },
     {
       "listing_id": 6166,
