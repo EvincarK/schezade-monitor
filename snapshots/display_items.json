@@ -3,22 +3,22 @@
     "name": "display",
     "ok": true,
     "source_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php",
-    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798880016",
-    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798880016",
-    "fetched_at_utc": "2027-01-02T08:53:36.317399+00:00",
+    "request_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798905679",
+    "final_url": "https://www.schezade.co.kr/pagegen/v2/custom/display/index.php?_schezade_monitor_ts=1798905679",
+    "fetched_at_utc": "2027-01-02T16:01:19.538777+00:00",
     "status_code": 200,
     "title": "전시 · 개봉품",
-    "html_chars": 413786,
-    "text_chars": 8146,
-    "link_count": 376,
-    "sha256": "68e3d622b5634891c6052f005c10775f2c741a300bcbf8a348b8f3a7e40dd415",
+    "html_chars": 411524,
+    "text_chars": 7993,
+    "link_count": 374,
+    "sha256": "2e5b4ae464f30a0e12fb75bf3e91f65a7b8976542aa2f39fdda54b53595a8ebc",
     "response_headers": {
-      "Date": "Sat, 02 Jan 2027 08:53:39 GMT",
+      "Date": "Sat, 02 Jan 2027 16:01:21 GMT",
       "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
       "Cache-Control": "no-store, no-cache, must-revalidate"
     }
   },
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "listing_id": 6209,
@@ -71,19 +71,6 @@
       "discount_percent": 60,
       "condition": "상태 80% · 양호 · 약간의 스크래치 가능",
       "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6166"
-    },
-    {
-      "listing_id": 6162,
-      "product_gid": 5672,
-      "brand": "Final",
-      "product_name": "C141 [2pin - 3.5mm]",
-      "category": "케이블",
-      "grade": "전시품",
-      "current_price": 111200,
-      "original_price": 278000,
-      "discount_percent": 60,
-      "condition": "상태 70% · 사용 흔적 있음",
-      "url": "https://www.schezade.co.kr/board/old_goods/g_detail2.html?no=6162"
     },
     {
       "listing_id": 6130,
